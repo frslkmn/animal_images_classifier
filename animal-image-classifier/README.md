@@ -2,6 +2,10 @@
 
 An image-classification project built in Google Colab. It uses transfer learning with **MobileNetV2** (pretrained on ImageNet) to classify animal images (e.g. Deer, Dog, Hen, Rabbit, Sheep).
 
+## DEMO FILE
+
+https://drive.google.com/file/d/1p5wS89CfW-7usoZ45LCd-L3KKbfSEL6j/view?usp=sharing
+
 ## What the notebook does
 
 1. Loads and unzips the animal image dataset (from Google Drive in Colab)
