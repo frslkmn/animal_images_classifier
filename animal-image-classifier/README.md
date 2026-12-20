@@ -15,7 +15,7 @@ An image-classification project built in Google Colab. It uses transfer learning
 ## Run it
 
 **In Colab (easiest):** open `Project_Assignment.ipynb` in Colab via
-`https://colab.research.google.com/github/<your-username>/<repo-name>/blob/main/Project_Assignment.ipynb`
+`https://colab.research.google.com/github/frslkmn/animal_images_classifier/blob/main/Project_Assignment.ipynb`
 
 The notebook expects this layout in your Google Drive:
 
