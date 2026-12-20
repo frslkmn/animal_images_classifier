@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Data & models (too large for git)
+*.zip
+animals/
+*.h5
+*.keras
+*.weights.h5
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
